@@ -1,0 +1,16 @@
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.0.0
+openpyxl>=3.0.0
+rapidfuzz>=3.0.0
+
+# AI Integration (Optional)
+replicate>=0.15.0
+
+# Development and Testing
+pytest>=6.2.5
+
+# Data processing
+xlrd>=2.0.1
+python-dateutil>=2.8.2

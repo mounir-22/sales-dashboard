@@ -1,0 +1,4 @@
+# Keep this directory but ignore its contents
+# Upload files will be stored here during app usage
+*
+!.gitkeep
